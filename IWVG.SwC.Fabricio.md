@@ -9,6 +9,12 @@ El hito incluirá:
 - 1 mejora para la clase DecimalCollection (con su respectivo test)
 - 3 mejoras para la clase Fraction (con sus respectivos tests)
 
+## Flujo de trabajo
+
+- Se sacarán ramas a partir de la rama `develop`
+- Todo el trabajo de las mejoras se las realizará en un rama independiente. El nombre de la rama será el título de la mejora: por ejemplo: `Feature1`
+- Al finalizar se realizará un merge sobre `develop`.
+
 ## Mejoras
 
 ### Feature1
